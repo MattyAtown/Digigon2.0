@@ -1,1 +1,2 @@
-# Digigon2.0
+# Digigon
+DigiVerse static website for Vercel. Deploy the contents of this folder. The /books/stolen-soul-diers/ route contains the original page-turning reader and 18 JPG pages. /downloads/ contains the illustrated PDF. The Source Code is a placeholder until its content is provided. Check image-generated lettering against the published manuscript before commercial publication.
